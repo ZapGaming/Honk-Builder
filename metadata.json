@@ -1,0 +1,5 @@
+{
+  "name": "Honk Level Builder",
+  "description": "A level editor for the Honk game, featuring object placement, property editing, and JSON export.",
+  "requestFramePermissions": []
+}
